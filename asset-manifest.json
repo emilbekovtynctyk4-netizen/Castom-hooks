@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/Castom-hooks/static/css/main.f855e6bc.css",
+    "main.js": "/Castom-hooks/static/js/main.4b8c8725.js",
+    "index.html": "/Castom-hooks/index.html",
+    "main.f855e6bc.css.map": "/Castom-hooks/static/css/main.f855e6bc.css.map",
+    "main.4b8c8725.js.map": "/Castom-hooks/static/js/main.4b8c8725.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.f855e6bc.css",
+    "static/js/main.4b8c8725.js"
+  ]
+}
